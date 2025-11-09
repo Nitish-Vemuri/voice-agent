@@ -1,0 +1,25 @@
+# Core Framework
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.4.2
+pydantic-settings==2.0.3
+
+# Async Support
+httpx==0.25.1
+asyncio==3.4.3
+
+# API Clients
+openai==1.3.0  # For GPT, TTS, and Whisper STT
+twilio==8.10.0  # For call handling
+
+# Utilities
+python-dotenv==1.0.0
+python-multipart==0.0.6
+python-jose==3.3.0  # For JWT handling
+aiohttp==3.8.6  # For async HTTP requests
+
+# Audio Processing
+wave==0.0.2
+
+# Logging
+structlog==23.2.0
