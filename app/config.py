@@ -21,6 +21,12 @@ class Settings(BaseSettings):
     DEFAULT_SAMPLE_RATE: int = 16000
     DEFAULT_AUDIO_FORMAT: str = "wav"
     
+    # Latency Optimization Settings
+    ENABLE_PROMPT_CACHING: bool = True  # Enable OpenAI prompt caching for faster responses
+    CACHE_SYSTEM_PROMPT: bool = True    # Cache the system prompt
+    CACHE_CONVERSATION_HISTORY: bool = True  # Cache conversation history
+    MAX_CACHED_TURNS: int = 8           # Max conversation turns to cache
+    
     class Config:
         env_file = ".env"
         env_file_encoding = "utf-8"
